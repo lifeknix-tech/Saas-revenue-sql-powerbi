@@ -22,7 +22,8 @@ Las 4 consultas están disponibles en [`queries.sql`](queries.sql). La Consulta 
 | 2026-06-01 | 664.00 | 693.00 | -4.18 |
 
 ## Dashboard
-![Dashboard de Ingresos y Facturación SaaS](images/Saas_portafolio.png)
+ <img width="1165" height="662" alt="Saas_portafolio " src="https://github.com/user-attachments/assets/45fe972a-2e6b-4677-92a1-04db82dfbb50" />
+
 
 ## Hallazgos Clave
 - **Ingresos Cobrados Totales (Ene–Jun 2026):** 3,963.00 en 37 facturas pagadas.
